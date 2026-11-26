@@ -14,6 +14,7 @@ import { startBashInitExtension } from './startBash';
 import { coverageInitExtension } from './coverage';
 import { copyOpenFilePathsInitExtension } from './copyOpenFilePaths';
 import { copyFilePathWithPositionInitExtension } from './copyFilePath';
+import { angularServeStatusInitExtension } from './angularServeStatus';
 
 // will init lazily
 export function activate(context: vscode.ExtensionContext) {
@@ -33,6 +34,7 @@ export function activate(context: vscode.ExtensionContext) {
   coverageInitExtension(context);
   copyOpenFilePathsInitExtension(context);
   copyFilePathWithPositionInitExtension(context);
+  angularServeStatusInitExtension(context);
 }
 
 export function deactivate() {

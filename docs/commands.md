@@ -1,5 +1,9 @@
 # Commands
 
+## angularServeStatus
+
+- **zanza.angularServeStatus.reinitialize** = Angular Serve Status: Reinitialize
+
 ## bookmark
 
 - **zanza.saveBookmark1** = Save Bookmark [1]

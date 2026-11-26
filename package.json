@@ -4,7 +4,7 @@
   "description": "simple things I miss from vscode",
   "publisher": "szkrd",
   "repository": "https://github.com/szkrd/zanza-vscode",
-  "version": "7.0.1",
+  "version": "8.0.3",
   "engines": {
     "vscode": "^1.140.0"
   },
@@ -249,6 +249,10 @@
       }
     ],
     "commands": [
+      {
+        "command": "zanza.angularServeStatus.reinitialize",
+        "title": "ZNZ: Angular Serve Status: Reinitialize"
+      },
       {
         "command": "zanza.saveBookmark1",
         "title": "ZNZ: Save Bookmark [1]"
