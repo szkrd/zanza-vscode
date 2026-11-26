@@ -49,6 +49,11 @@
 
 - **zanza.commentDown** = Toggle Line Comment, Move Cursor Down
 
+## copyFilePath
+
+- **zanza.copyFilePathWithPosition** = File: Copy Path of Active File (with row and col)
+- **zanza.copyRelativeFilePathWithPosition** = File: Copy Relative Path of Active File (with row and col)
+
 ## copyOpenFilePaths
 
 - **zanza.copyOpenFilePaths** = Copy Open File Paths to Clipboard
@@ -110,4 +115,4 @@
 - **zanza.startTerminal** = Start Terminal Here (_launches cmd.exe / Terminal / gnome-terminal_)
 
 
-(generated at 2026-10-17)
+(generated at 2026-11-26)
