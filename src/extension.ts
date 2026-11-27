@@ -13,6 +13,9 @@ import { sortLinesInitExtension } from './sortLines';
 import { startBashInitExtension } from './startBash';
 import { coverageInitExtension } from './coverage';
 import { moveNamespaceImportsInitExtension } from './moveNamespaceImports';
+import { copyOpenFilePathsInitExtension } from './copyOpenFilePaths';
+import { copyFilePathWithPositionInitExtension } from './copyFilePath';
+import { angularServeStatusInitExtension } from './angularServeStatus';
 
 // will init lazily
 export function activate(context: vscode.ExtensionContext) {
@@ -31,6 +34,9 @@ export function activate(context: vscode.ExtensionContext) {
   multipleCommandsInitExtension(context);
   coverageInitExtension(context);
   moveNamespaceImportsInitExtension(context);
+  copyOpenFilePathsInitExtension(context);
+  copyFilePathWithPositionInitExtension(context);
+  angularServeStatusInitExtension(context);
 }
 
 export function deactivate() {

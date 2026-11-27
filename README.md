@@ -14,12 +14,13 @@ The current [list of commands can be found here](./docs/commands.md).
 
 Adding a new command:
 
-1. add new command file in _src/_ (like "foo.ts") and import it in _src/extension.ts_
+1. add new command file in _./src/_ (like "foo.ts")
   (be careful with `registerCommand` vs `registerTextEditorCommand` when reusing from another command)
-2. add new meta file in _src/_ (like "fooMeta.js") for keyboard, command or menu setup
-3. change `version` in _package.json_
-4. update vsce `npm install -D @vscode/vsce@X.Y.Z` (with proper version) if it was outdated
-5. `npm run build` (even before launching the extension dev mode)
+2. import it in _./src/extension.ts_
+3. add new meta file in _./src/_ (like "fooMeta.js") for keyboard, command or menu setup
+4. change `version` in _./package.json_
+5. update vsce `npm install -D @vscode/vsce@X.Y.Z` (with proper version) if it was outdated
+6. `npm run build` (even before launching the extension dev mode)
 
 Adding new icons:
 

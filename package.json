@@ -4,7 +4,7 @@
   "description": "simple things I miss from vscode",
   "publisher": "szkrd",
   "repository": "https://github.com/szkrd/zanza-vscode",
-  "version": "6.0.0",
+  "version": "8.0.3",
   "engines": {
     "vscode": "^1.140.0"
   },
@@ -250,176 +250,188 @@
     ],
     "commands": [
       {
+        "command": "zanza.angularServeStatus.reinitialize",
+        "title": "ZNZ: Angular Serve Status: Reinitialize"
+      },
+      {
         "command": "zanza.saveBookmark1",
-        "title": "Save Bookmark [1]"
+        "title": "ZNZ: Save Bookmark [1]"
       },
       {
         "command": "zanza.loadBookmark1",
-        "title": "Load Bookmark [1]"
+        "title": "ZNZ: Load Bookmark [1]"
       },
       {
         "command": "zanza.saveBookmark2",
-        "title": "Save Bookmark [2]"
+        "title": "ZNZ: Save Bookmark [2]"
       },
       {
         "command": "zanza.loadBookmark2",
-        "title": "Load Bookmark [2]"
+        "title": "ZNZ: Load Bookmark [2]"
       },
       {
         "command": "zanza.saveBookmark3",
-        "title": "Save Bookmark [3]"
+        "title": "ZNZ: Save Bookmark [3]"
       },
       {
         "command": "zanza.loadBookmark3",
-        "title": "Load Bookmark [3]"
+        "title": "ZNZ: Load Bookmark [3]"
       },
       {
         "command": "zanza.saveBookmark4",
-        "title": "Save Bookmark [4]"
+        "title": "ZNZ: Save Bookmark [4]"
       },
       {
         "command": "zanza.loadBookmark4",
-        "title": "Load Bookmark [4]"
+        "title": "ZNZ: Load Bookmark [4]"
       },
       {
         "command": "zanza.saveBookmark5",
-        "title": "Save Bookmark [5]"
+        "title": "ZNZ: Save Bookmark [5]"
       },
       {
         "command": "zanza.loadBookmark5",
-        "title": "Load Bookmark [5]"
+        "title": "ZNZ: Load Bookmark [5]"
       },
       {
         "command": "zanza.saveBookmark6",
-        "title": "Save Bookmark [6]"
+        "title": "ZNZ: Save Bookmark [6]"
       },
       {
         "command": "zanza.loadBookmark6",
-        "title": "Load Bookmark [6]"
+        "title": "ZNZ: Load Bookmark [6]"
       },
       {
         "command": "zanza.saveBookmark7",
-        "title": "Save Bookmark [7]"
+        "title": "ZNZ: Save Bookmark [7]"
       },
       {
         "command": "zanza.loadBookmark7",
-        "title": "Load Bookmark [7]"
+        "title": "ZNZ: Load Bookmark [7]"
       },
       {
         "command": "zanza.saveBookmark8",
-        "title": "Save Bookmark [8]"
+        "title": "ZNZ: Save Bookmark [8]"
       },
       {
         "command": "zanza.loadBookmark8",
-        "title": "Load Bookmark [8]"
+        "title": "ZNZ: Load Bookmark [8]"
       },
       {
         "command": "zanza.loadBookmarkFromPicker",
-        "title": "Load Bookmark"
+        "title": "ZNZ: Load Bookmark"
       },
       {
         "command": "zanza.saveBookmarkToPicker",
-        "title": "Save Bookmark"
+        "title": "ZNZ: Save Bookmark"
       },
       {
         "command": "zanza.flushBookmarks",
-        "title": "Flush Bookmarks"
+        "title": "ZNZ: Flush Bookmarks"
       },
       {
         "command": "zanza.transformToCamelCase",
-        "title": "Transform Selection to Camel Case (fooBar)"
+        "title": "ZNZ: Transform Selection to Camel Case (fooBar)"
       },
       {
         "command": "zanza.transformToKebabCase",
-        "title": "Transform Selection to Kebab Case (foo-bar)"
+        "title": "ZNZ: Transform Selection to Kebab Case (foo-bar)"
       },
       {
         "command": "zanza.transformToPascalCase",
-        "title": "Transform Selection to Pascal Case (FooBar)"
+        "title": "ZNZ: Transform Selection to Pascal Case (FooBar)"
       },
       {
         "command": "zanza.transformToSnakeCase",
-        "title": "Transform Selection to Snake Case Proper (foo_bar)"
+        "title": "ZNZ: Transform Selection to Snake Case Proper (foo_bar)"
       },
       {
         "command": "zanza.transformToScreamingSnakeCase",
-        "title": "Transform Selection to Screaming Snake Case (FOO_BAR)"
+        "title": "ZNZ: Transform Selection to Screaming Snake Case (FOO_BAR)"
       },
       {
         "command": "zanza.transformToConstantCase",
-        "title": "Transform Selection to Constant Case (FOO_BAR)"
+        "title": "ZNZ: Transform Selection to Constant Case (FOO_BAR)"
       },
       {
         "command": "zanza.transformToSentenceCase",
-        "title": "Transform Selection to Sentence Case (Foo bar)"
+        "title": "ZNZ: Transform Selection to Sentence Case (Foo bar)"
       },
       {
         "command": "zanza.transformToSentencePascalCase",
-        "title": "Transform Selection to Sentence Pascal Case (Foo Bar)"
+        "title": "ZNZ: Transform Selection to Sentence Pascal Case (Foo Bar)"
       },
       {
         "command": "zanza.transformToSplitToWords",
-        "title": "Transform Selection to Split Words (foo bar)"
+        "title": "ZNZ: Transform Selection to Split Words (foo bar)"
       },
       {
         "command": "zanza.copyToBuffer",
-        "title": "Copy to Buffer"
+        "title": "ZNZ: Copy to Buffer"
       },
       {
         "command": "zanza.cutToBuffer",
-        "title": "Cut to Buffer"
+        "title": "ZNZ: Cut to Buffer"
       },
       {
         "command": "zanza.pasteFromBuffer1",
-        "title": "Paste from Buffer [1]"
+        "title": "ZNZ: Paste from Buffer [1]"
       },
       {
         "command": "zanza.pasteFromBuffer2",
-        "title": "Paste from Buffer [2]"
+        "title": "ZNZ: Paste from Buffer [2]"
       },
       {
         "command": "zanza.pasteFromBuffer3",
-        "title": "Paste from Buffer [3]"
+        "title": "ZNZ: Paste from Buffer [3]"
       },
       {
         "command": "zanza.pasteFromBuffer4",
-        "title": "Paste from Buffer [4]"
+        "title": "ZNZ: Paste from Buffer [4]"
       },
       {
         "command": "zanza.pasteFromBuffer5",
-        "title": "Paste from Buffer [5]"
+        "title": "ZNZ: Paste from Buffer [5]"
       },
       {
         "command": "zanza.showClipboardBuffer",
-        "title": "Show Clipboard Buffer"
+        "title": "ZNZ: Show Clipboard Buffer"
       },
       {
         "command": "zanza.commentDown",
-        "title": "Toggle Line Comment, Move Cursor Down"
+        "title": "ZNZ: Toggle Line Comment, Move Cursor Down"
+      },
+      {
+        "command": "zanza.copyFilePathWithPosition",
+        "title": "ZNZ: File: Copy Path of Active File (with row and col)"
+      },
+      {
+        "command": "zanza.copyRelativeFilePathWithPosition",
+        "title": "ZNZ: File: Copy Relative Path of Active File (with row and col)"
       },
       {
         "command": "zanza.copyOpenFilePaths",
-        "title": "Copy Open File Paths to Clipboard"
+        "title": "ZNZ: Copy Open File Paths to Clipboard"
       },
       {
         "command": "zanza.openFilesFromClipboard",
-        "title": "Open Files from Clipboard"
+        "title": "ZNZ: Open Files from Clipboard"
       },
       {
         "command": "zanza.openFilesFromCurrentFile",
-        "title": "Open Files from Current Opened File (selection or all)"
+        "title": "ZNZ: Open Files from Current Opened File (selection or all)"
       },
       {
         "command": "zanza.coverageOpenInBrowser",
-        "title": "Open Existing Coverage HTML in Browser"
+        "title": "ZNZ: Open Existing Coverage HTML in Browser"
       },
       {
         "command": "zanza.fromDiffToFile",
-        "title": "Close Diff and Go to File"
+        "title": "ZNZ: Close Diff and Go to File"
       },
       {
         "command": "zanza.greedyDeleteLeft",
-        "title": "Greedy Delete Left"
+        "title": "ZNZ: Greedy Delete Left"
       },
       {
         "command": "zanza.moveNamespaceImports",
@@ -427,99 +439,99 @@
       },
       {
         "command": "zanza.multiCommandLintFormat",
-        "title": "Multi Command: sort imports, format, lint fix, format"
+        "title": "ZNZ: Multi Command: sort imports, format, lint fix, format"
       },
       {
         "command": "zanza.openFolderNewInstance",
-        "title": "Open Folder in New Instance"
+        "title": "ZNZ: Open Folder in New Instance"
       },
       {
         "command": "zanza.openFolderNewInstanceFromEditor",
-        "title": "Open Folder in New Instance"
+        "title": "ZNZ: Open Folder in New Instance"
       },
       {
         "command": "zanza.openSelection",
-        "title": "Quick Open Selection or Clipboard"
+        "title": "ZNZ: Quick Open Selection or Clipboard"
       },
       {
         "command": "zanza.peafowlColorReset",
-        "title": "Peafowl Color: Reset"
+        "title": "ZNZ: Peafowl Color: Reset"
       },
       {
         "command": "zanza.peafowlColorDimGray",
-        "title": "Peafowl Color: Dim Gray (dark)"
+        "title": "ZNZ: Peafowl Color: Dim Gray (dark)"
       },
       {
         "command": "zanza.peafowlColorTeal",
-        "title": "Peafowl Color: Teal (dark)"
+        "title": "ZNZ: Peafowl Color: Teal (dark)"
       },
       {
         "command": "zanza.peafowlColorSienna",
-        "title": "Peafowl Color: Sienna (dark)"
+        "title": "ZNZ: Peafowl Color: Sienna (dark)"
       },
       {
         "command": "zanza.peafowlColorDarkRed",
-        "title": "Peafowl Color: Dark Red (dark)"
+        "title": "ZNZ: Peafowl Color: Dark Red (dark)"
       },
       {
         "command": "zanza.peafowlColorDarkGreen",
-        "title": "Peafowl Color: Dark Green (dark)"
+        "title": "ZNZ: Peafowl Color: Dark Green (dark)"
       },
       {
         "command": "zanza.peafowlColorDarkOliveGreen",
-        "title": "Peafowl Color: Dark Olive Green (dark)"
+        "title": "ZNZ: Peafowl Color: Dark Olive Green (dark)"
       },
       {
         "command": "zanza.peafowlColorDarkSlateBlue",
-        "title": "Peafowl Color: Dark Slate Blue (dark)"
+        "title": "ZNZ: Peafowl Color: Dark Slate Blue (dark)"
       },
       {
         "command": "zanza.peafowlColorDarkMagenta",
-        "title": "Peafowl Color: Dark Magenta (dark)"
+        "title": "ZNZ: Peafowl Color: Dark Magenta (dark)"
       },
       {
         "command": "zanza.peafowlColorMaroon",
-        "title": "Peafowl Color: Maroon (dark)"
+        "title": "ZNZ: Peafowl Color: Maroon (dark)"
       },
       {
         "command": "zanza.peafowlColorThistle",
-        "title": "Peafowl Color: Thistle (light)"
+        "title": "ZNZ: Peafowl Color: Thistle (light)"
       },
       {
         "command": "zanza.peafowlColorSilver",
-        "title": "Peafowl Color: Silver (light)"
+        "title": "ZNZ: Peafowl Color: Silver (light)"
       },
       {
         "command": "zanza.peafowlColorLightGreen",
-        "title": "Peafowl Color: Light Green (light)"
+        "title": "ZNZ: Peafowl Color: Light Green (light)"
       },
       {
         "command": "zanza.peafowlColorLightSkyBlue",
-        "title": "Peafowl Color: Light Sky Blue (light)"
+        "title": "ZNZ: Peafowl Color: Light Sky Blue (light)"
       },
       {
         "command": "zanza.peafowlColorLightPink",
-        "title": "Peafowl Color: Light Pink (light)"
+        "title": "ZNZ: Peafowl Color: Light Pink (light)"
       },
       {
         "command": "zanza.peafowlColorCornsilk",
-        "title": "Peafowl Color: Cornsilk (light)"
+        "title": "ZNZ: Peafowl Color: Cornsilk (light)"
       },
       {
         "command": "zanza.sortLinesAsc",
-        "title": "Sort All/Selected Ascending, Remove Empty Lines"
+        "title": "ZNZ: Sort All/Selected Ascending, Remove Empty Lines"
       },
       {
         "command": "zanza.sortLinesDesc",
-        "title": "Sort All/Selected Descending, Remove Empty Lines"
+        "title": "ZNZ: Sort All/Selected Descending, Remove Empty Lines"
       },
       {
         "command": "zanza.startGitBash",
-        "title": "Start Git Bash Here"
+        "title": "ZNZ: Start Git Bash Here"
       },
       {
         "command": "zanza.startTerminal",
-        "title": "Start Terminal Here"
+        "title": "ZNZ: Start Terminal Here"
       }
     ],
     "menus": {

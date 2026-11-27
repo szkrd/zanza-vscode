@@ -5,6 +5,10 @@
 const fs = require('fs');
 const output = require('../package.json');
 
+const titlePrefix = 'ZNZ';
+const skipKeys = false;
+const skipAdditionalKeys = false;
+
 console.info('Requiring Meta files from ./src:');
 const partsNamed = fs
   .readdirSync('./src')
@@ -50,11 +54,11 @@ const menus = {
 
 parts.flat().forEach((part) => {
   // activation event (deprecated)
-  // with vscode 1.75+ these are automated on the ide level
+  // with vscode 1.75+ these are automated on the IDE level
   // `activationEvents.push(`onCommand:${part.command}`);`
 
   // keybinding
-  if (part.key) {
+  if (part.key && !skipKeys) {
     const keybinding = {
       command: part.command,
       key: part.key,
@@ -65,11 +69,14 @@ parts.flat().forEach((part) => {
     if (part.mac) {
       keybinding.mac = part.mac;
     }
-    keybindings.push(keybinding);
+    const skip = part.additional && skipAdditionalKeys;
+    if (!skip) {
+      keybindings.push(keybinding);
+    }
   }
   // command
   if (part.title) {
-    commands.push({ command: part.command, title: part.title });
+    commands.push({ command: part.command, title: [titlePrefix, part.title].join(': ') });
   }
   // menu
   if (part.menu) {
