@@ -14,7 +14,7 @@ function moveNamespaceImports(textEditor: vscode.TextEditor) {
   let counter = 0;
   const nsImportRex = /^import\s+[a-zA-Z0-9-_]*\s+=\s+[^;]*;$/;
   const afterLines: string[] = [];
-  
+
   const nsLines: string[] = []; // lines with namespace-like imports
   const noNsLines: string[] = []; // every other line (we work only on these)
   lines.forEach((line, i) => {
@@ -29,7 +29,8 @@ function moveNamespaceImports(textEditor: vscode.TextEditor) {
   let done = false;
   noNsLines.forEach((line, i) => {
     const trimLine = line.trim().replace(/;\s+\/\/.*$/, ''); // line trimmed and ending comment removed (hopefully)
-    if (done) { // we're finished with the imports stuff, the rest probably is code
+    if (done) {
+      // we're finished with the imports stuff, the rest probably is code
       afterLines.push(line);
       return;
     }
@@ -46,7 +47,7 @@ function moveNamespaceImports(textEditor: vscode.TextEditor) {
       return; // range comments are a pain, sorry
     }
     // single line real import (`import ... from ...;`)
-    if (trimLine.startsWith('import ') && line.includes(' from \'') && line.endsWith(';')) {
+    if (trimLine.startsWith('import ') && line.includes(" from '") && line.endsWith(';')) {
       return;
     }
     // `import ...;` (for example `import * as foobar;` or `import 'foobar';`)
@@ -68,13 +69,7 @@ function moveNamespaceImports(textEditor: vscode.TextEditor) {
     afterLines.push(line); // the current line did not look like an importish one, so we must be in the after phase
   });
 
-  const newLines = [
-    ...noNsLines.slice(0, counter),
-    '',
-    ...nsLines,
-    '',
-    ...afterLines,
-  ];
+  const newLines = [...noNsLines.slice(0, counter), '', ...nsLines, '', ...afterLines];
   const mergedText = newLines.join('\n').replace(/\n{3,}/g, '\n\n'); // join all and remove 2+ empty lines
 
   return textEditor.edit((editBuilder) => {

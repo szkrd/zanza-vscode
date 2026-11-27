@@ -1,7 +1,7 @@
 import * as vscode from 'vscode';
 import { getAddDisposable } from './utils';
 
-const sleep = (ms = 0) => new Promise(resolve => setTimeout(resolve, ms));
+const sleep = (ms = 0) => new Promise((resolve) => setTimeout(resolve, ms));
 
 async function lintFormat(textEditor: vscode.TextEditor, edit: vscode.TextEditorEdit) {
   // `typescript.organizeImports` has been removed and `typescript.removeUnusedImports` is not enough
@@ -27,5 +27,9 @@ export function multipleCommandsInitExtension(context: vscode.ExtensionContext) 
   const { registerTextEditorCommand } = vscode.commands;
 
   add(registerTextEditorCommand('zanza.multiCommandLintFormat', (textEditor, edit) => lintFormat(textEditor, edit)));
-  add(registerTextEditorCommand('zanza.multiCommandLintFormatAlternate', (textEditor, edit) => lintFormatAlternate(textEditor, edit)));
+  add(
+    registerTextEditorCommand('zanza.multiCommandLintFormatAlternate', (textEditor, edit) =>
+      lintFormatAlternate(textEditor, edit),
+    ),
+  );
 }
