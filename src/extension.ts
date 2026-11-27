@@ -16,6 +16,7 @@ import { moveNamespaceImportsInitExtension } from './moveNamespaceImports';
 import { copyOpenFilePathsInitExtension } from './copyOpenFilePaths';
 import { copyFilePathWithPositionInitExtension } from './copyFilePath';
 import { angularServeStatusInitExtension } from './angularServeStatus';
+import { moveNamespaceImportsRevisedInitExtension } from './moveNamespaceImportsRevised';
 
 // will init lazily
 export function activate(context: vscode.ExtensionContext) {
@@ -34,6 +35,7 @@ export function activate(context: vscode.ExtensionContext) {
   multipleCommandsInitExtension(context);
   coverageInitExtension(context);
   moveNamespaceImportsInitExtension(context);
+  moveNamespaceImportsRevisedInitExtension(context);
   copyOpenFilePathsInitExtension(context);
   copyFilePathWithPositionInitExtension(context);
   angularServeStatusInitExtension(context);

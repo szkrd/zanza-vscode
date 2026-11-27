@@ -1,3 +1,1 @@
-module.exports = [
-  { command: 'zanza.moveNamespaceImports', title: 'Tries to move namespace imports after the real imports' },
-];
+module.exports = [{ command: 'zanza.moveNamespaceImports', title: 'Reorder namespace imports' }];
