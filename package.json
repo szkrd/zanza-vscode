@@ -434,6 +434,10 @@
         "title": "ZNZ: Greedy Delete Left"
       },
       {
+        "command": "zanza.moveNamespaceImports",
+        "title": "Tries to move namespace imports after the real imports"
+      },
+      {
         "command": "zanza.multiCommandLintFormat",
         "title": "ZNZ: Multi Command: sort imports, format, lint fix, format"
       },

@@ -76,6 +76,10 @@
 
 - **zanza.greedyDeleteLeft** = Greedy Delete Left
 
+## moveNamespaceImports
+
+- **zanza.moveNamespaceImports** = Tries to move namespace imports after the real imports
+
 ## multipleCommands
 
 - **zanza.multiCommandLintFormat** = Multi Command: sort imports, format, lint fix, format

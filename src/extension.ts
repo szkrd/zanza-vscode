@@ -12,6 +12,7 @@ import { peafowlColorInitExtension } from './peafowlColor';
 import { sortLinesInitExtension } from './sortLines';
 import { startBashInitExtension } from './startBash';
 import { coverageInitExtension } from './coverage';
+import { moveNamespaceImportsInitExtension } from './moveNamespaceImports';
 import { copyOpenFilePathsInitExtension } from './copyOpenFilePaths';
 import { copyFilePathWithPositionInitExtension } from './copyFilePath';
 import { angularServeStatusInitExtension } from './angularServeStatus';
@@ -32,6 +33,7 @@ export function activate(context: vscode.ExtensionContext) {
   sortLinesInitExtension(context);
   multipleCommandsInitExtension(context);
   coverageInitExtension(context);
+  moveNamespaceImportsInitExtension(context);
   copyOpenFilePathsInitExtension(context);
   copyFilePathWithPositionInitExtension(context);
   angularServeStatusInitExtension(context);
