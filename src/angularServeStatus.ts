@@ -60,8 +60,15 @@ async function readExecutionOutput(execution: vscode.TerminalShellExecution) {
 
       const successIndex = buffer.lastIndexOf('Application bundle generation complete.');
       const failureIndex = buffer.lastIndexOf('Application bundle generation failed.');
+      const unknownIndex = buffer.lastIndexOf('Changes detected. Rebuilding...'); // More like in progress.
 
-      if (successIndex === -1 && failureIndex === -1) continue;
+      if (successIndex === -1 && failureIndex === -1 && unknownIndex === -1) continue;
+
+      if (unknownIndex > failureIndex && unknownIndex > successIndex) {
+        // The last known message is about rebuilding.
+        updateStatusBarItem('unknown');
+        continue;
+      }
 
       if (successIndex > failureIndex) {
         updateStatusBarItem('success');

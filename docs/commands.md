@@ -80,9 +80,14 @@
 
 - **zanza.moveNamespaceImports** = Tries to move namespace imports after the real imports
 
+## moveNamespaceImportsRevised
+
+- **zanza.moveNamespaceImportsRevised** = Tries to move namespace imports after the real imports (revised)
+
 ## multipleCommands
 
 - **zanza.multiCommandLintFormat** = Multi Command: sort imports, format, lint fix, format
+- **zanza.multiCommandLintFormatAlternate** = Multi Command: sort imports, format, lint fix, format (alternate)
 
 ## openFolderNewInstance
 
@@ -123,4 +128,4 @@
 - **zanza.startTerminal** = Start Terminal Here (_launches cmd.exe / Terminal / gnome-terminal_)
 
 
-(generated at 2026-11-26)
+(generated at 2026-11-27)

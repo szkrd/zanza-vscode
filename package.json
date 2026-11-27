@@ -4,7 +4,7 @@
   "description": "simple things I miss from vscode",
   "publisher": "szkrd",
   "repository": "https://github.com/szkrd/zanza-vscode",
-  "version": "8.0.3",
+  "version": "9.1.0",
   "engines": {
     "vscode": "^1.140.0"
   },
@@ -435,11 +435,19 @@
       },
       {
         "command": "zanza.moveNamespaceImports",
-        "title": "Tries to move namespace imports after the real imports"
+        "title": "ZNZ: Tries to move namespace imports after the real imports"
+      },
+      {
+        "command": "zanza.moveNamespaceImportsRevised",
+        "title": "ZNZ: Tries to move namespace imports after the real imports (revised)"
       },
       {
         "command": "zanza.multiCommandLintFormat",
         "title": "ZNZ: Multi Command: sort imports, format, lint fix, format"
+      },
+      {
+        "command": "zanza.multiCommandLintFormatAlternate",
+        "title": "ZNZ: Multi Command: sort imports, format, lint fix, format (alternate)"
       },
       {
         "command": "zanza.openFolderNewInstance",
